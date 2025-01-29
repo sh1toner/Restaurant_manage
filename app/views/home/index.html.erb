@@ -1,0 +1,15 @@
+<% content_for :title, "Home" %>
+
+<h1>Welcome to Restaurant Management</h1>
+
+<div class="btn-group-vertical" role="group" aria-label="Main navigation">
+  <%= link_to 'Dishes', dishes_path, class: 'btn btn-primary btn-lg' %>
+  <%= link_to 'Categories', categories_path, class: 'btn btn-secondary btn-lg' %>
+  <%= link_to 'Orders', orders_path, class: 'btn btn-success btn-lg' %>
+  <%= link_to 'Tables', tables_path, class: 'btn btn-danger btn-lg' %>
+  <%= link_to 'Order Items', order_items_path, class: 'btn btn-warning btn-lg' %>
+  <%= link_to 'Inventories', inventories_path, class: 'btn btn-info btn-lg' %>
+  <%= link_to 'Sales Reports', reports_sales_path, class: 'btn btn-light btn-lg' %>
+  <%= link_to 'Dish Performance Reports', reports_dish_performance_path, class: 'btn btn-dark btn-lg' %>
+  <%= link_to 'Waiter Performance Reports', reports_waiter_performance_path, class: 'btn btn-primary btn-lg' %>
+</div>

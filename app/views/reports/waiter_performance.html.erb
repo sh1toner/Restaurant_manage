@@ -1,0 +1,22 @@
+<% content_for :title, "Waiter Performance Reports" %>
+
+<h1>Waiter Performance Reports</h1>
+
+<table class="table">
+  <thead>
+    <tr>
+      <th>Waiter</th>
+      <th>Total Sales</th>
+    </tr>
+  </thead>
+  <tbody>
+    <% @waiter_performance.each do |waiter, total| %>
+      <tr>
+        <td><%= waiter %></td>
+        <td><%= number_to_currency(total) %></td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>
+
+<%= link_to "Home", root_path, class: 'btn btn-secondary' %>

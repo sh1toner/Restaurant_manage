@@ -1,0 +1,2 @@
+<%= turbo_stream.replace @dish, partial: 'dishes/dish', locals: { dish: @dish } %>
+<%= turbo_stream.append 'flash', partial: 'shared/flash', locals: { notice: "Dish was successfully updated." } %>

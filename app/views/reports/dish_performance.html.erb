@@ -1,0 +1,22 @@
+<% content_for :title, "Dish Performance Reports" %>
+
+<h1>Dish Performance Reports</h1>
+
+<table class="table">
+  <thead>
+    <tr>
+      <th>Dish</th>
+      <th>Quantity Sold</th>
+    </tr>
+  </thead>
+  <tbody>
+    <% @dish_performance.each do |dish, quantity| %>
+      <tr>
+        <td><%= dish %></td>
+        <td><%= quantity %></td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>
+
+<%= link_to "Home", root_path, class: 'btn btn-secondary' %> 

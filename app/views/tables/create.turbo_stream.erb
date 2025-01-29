@@ -1,0 +1,3 @@
+<%= turbo_stream.append 'tables', partial: 'tables/table', locals: { table: @table } %>
+<%= turbo_stream.replace 'table_form', partial: 'tables/form', locals: { table: Table.new } %>
+<%= turbo_stream.append 'flash', partial: 'shared/flash', locals: { notice: "Table was successfully created." } %>

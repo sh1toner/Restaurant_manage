@@ -1,0 +1,2 @@
+<%= turbo_stream.remove @order %>
+<%= turbo_stream.append 'flash', partial: 'shared/flash', locals: { notice: "Order was successfully destroyed." } %>

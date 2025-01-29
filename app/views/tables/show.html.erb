@@ -1,0 +1,13 @@
+<p class="text-success"><%= notice %></p>
+
+<h1>Table Details</h1>
+
+<div class="card">
+  <div class="card-body">
+    <h5 class="card-title">Table ID: <%= @table.id %></h5>
+    <p class="card-text"><strong>Number:</strong> <%= @table.number %></p>
+    <%= link_to 'Edit', edit_table_path(@table), class: 'btn btn-warning' %>
+    <%= link_to 'Back', tables_path, class: 'btn btn-secondary' %>
+    <%= link_to 'Delete', @table, method: :delete, data: { confirm: 'Are you sure?' }, class: 'btn btn-danger' %>
+  </div>
+</div>

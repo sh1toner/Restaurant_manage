@@ -1,0 +1,14 @@
+<p class="text-success"><%= notice %></p>
+
+<h1>Inventory Details</h1>
+
+<div class="card">
+  <div class="card-body">
+    <h5 class="card-title">Inventory ID: <%= @inventory.id %></h5>
+    <p class="card-text"><strong>Name:</strong> <%= @inventory.name %></p>
+    <p class="card-text"><strong>Quantity:</strong> <%= @inventory.quantity %></p>
+    <%= link_to 'Edit', edit_inventory_path(@inventory), class: 'btn btn-warning' %>
+    <%= link_to 'Back', inventories_path, class: 'btn btn-secondary' %>
+    <%= link_to 'Delete', @inventory, method: :delete, data: { confirm: 'Are you sure?', turbo_stream: true }, class: 'btn btn-danger' %>
+  </div>
+</div>

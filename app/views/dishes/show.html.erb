@@ -1,0 +1,14 @@
+<h1>Dish Details</h1>
+
+<div class="card">
+  <div class="card-body">
+    <h5 class="card-title">Dish ID: <%= @dish.id %></h5>
+    <p class="card-text"><strong>Name:</strong> <%= @dish.name %></p>
+    <p class="card-text"><strong>Description:</strong> <%= @dish.description %></p>
+    <p class="card-text"><strong>Price:</strong> <%= @dish.price %></p>
+    <p class="card-text"><strong>Category:</strong> <%= @dish.category_id %></p>
+    <%= link_to 'Edit', edit_dish_path(@dish), class: 'btn btn-warning' %>
+    <%= link_to 'Back', dishes_path, class: 'btn btn-secondary' %>
+    <%= link_to 'Delete', @dish, method: :delete, data: { confirm: 'Are you sure?', turbo_stream: true }, class: 'btn btn-danger' %>
+  </div>
+</div>

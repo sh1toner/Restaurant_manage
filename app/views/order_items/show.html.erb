@@ -1,0 +1,15 @@
+<p class="text-success"><%= notice %></p>
+
+<h1>Order Item Details</h1>
+
+<div class="card">
+  <div class="card-body">
+    <h5 class="card-title">Order Item ID: <%= @order_item.id %></h5>
+    <p class="card-text"><strong>Order ID:</strong> <%= @order_item.order_id %></p>
+    <p class="card-text"><strong>Dish ID:</strong> <%= @order_item.dish_id %></p>
+    <p class="card-text"><strong>Quantity:</strong> <%= @order_item.quantity %></p>
+    <%= link_to 'Edit', edit_order_item_path(@order_item), class: 'btn btn-warning' %>
+    <%= link_to 'Back', order_items_path, class: 'btn btn-secondary' %>
+    <%= link_to 'Delete', @order_item, method: :delete, data: { confirm: 'Are you sure?' }, class: 'btn btn-danger' %>
+  </div>
+</div>

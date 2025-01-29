@@ -1,0 +1,2 @@
+<%= turbo_stream.replace @table, partial: 'tables/table', locals: { table: @table } %>
+<%= turbo_stream.append 'flash', partial: 'shared/flash', locals: { notice: "Table was successfully updated." } %>

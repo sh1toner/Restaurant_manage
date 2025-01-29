@@ -1,0 +1,22 @@
+<% content_for :title, "Sales Reports" %>
+
+<h1>Sales Reports</h1>
+
+<table class="table">
+  <thead>
+    <tr>
+      <th>Date</th>
+      <th>Total Sales</th>
+    </tr>
+  </thead>
+  <tbody>
+    <% @sales.each do |date, total| %>
+      <tr>
+        <td><%= date %></td>
+        <td><%= number_to_currency(total) %></td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>
+
+<%= link_to "Home", root_path, class: 'btn btn-secondary' %> 

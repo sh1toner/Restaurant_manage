@@ -1,0 +1,33 @@
+<p class="text-success"><%= notice %></p>
+
+<% content_for :title, "Tables" %>
+
+<h1 class="my-4">Tables</h1>
+
+<div id="tables" class="table-responsive">
+  <table class="table table-striped table-bordered">
+    <thead class="thead-dark">
+      <tr>
+        <th>ID</th>
+        <th>Number</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% @tables.each do |table| %>
+        <tr>
+          <td><%= table.id %></td>
+          <td><%= table.number %></td>
+          <td>
+            <%= link_to 'Show', table, class: 'btn btn-primary btn-sm' %>
+            <%= link_to 'Edit', edit_table_path(table), class: 'btn btn-warning btn-sm' %>
+            <%= link_to 'Delete', table, method: :delete, data: { confirm: 'Are you sure?' }, class: 'btn btn-danger btn-sm' %>
+          </td>
+        </tr>
+      <% end %>
+    </tbody>
+  </table>
+</div>
+
+<%= link_to 'New Table', new_table_path, class: 'btn btn-success' %>
+<%= link_to 'Home', root_path, class: 'btn btn-secondary' %>

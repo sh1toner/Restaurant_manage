@@ -1,0 +1,13 @@
+<p class="text-success"><%= notice %></p>
+
+<h1>Category Details</h1>
+
+<div class="card">
+  <div class="card-body">
+    <h5 class="card-title">Category ID: <%= @category.id %></h5>
+    <p class="card-text"><strong>Name:</strong> <%= @category.name %></p>
+    <%= link_to 'Edit', edit_category_path(@category), class: 'btn btn-warning' %>
+    <%= link_to 'Back', categories_path, class: 'btn btn-secondary' %>
+    <%= link_to 'Delete', @category, method: :delete, data: { confirm: 'Are you sure?' }, class: 'btn btn-danger' %>
+  </div>
+</div>

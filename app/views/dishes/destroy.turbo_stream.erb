@@ -1,0 +1,2 @@
+<%= turbo_stream.remove @dish %>
+<%= turbo_stream.append 'flash', partial: 'shared/flash', locals: { notice: "Dish was successfully destroyed." } %>

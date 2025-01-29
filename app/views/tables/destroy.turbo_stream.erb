@@ -1,0 +1,2 @@
+<%= turbo_stream.remove @table %>
+<%= turbo_stream.append 'flash', partial: 'shared/flash', locals: { notice: "Table was successfully destroyed." } %>

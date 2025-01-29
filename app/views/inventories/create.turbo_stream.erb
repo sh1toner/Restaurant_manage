@@ -1,0 +1,3 @@
+<%= turbo_stream.append 'inventories', partial: 'inventories/inventory', locals: { inventory: @inventory } %>
+<%= turbo_stream.replace 'inventory_form', partial: 'inventories/form', locals: { inventory: Inventory.new } %>
+<%= turbo_stream.append 'flash', partial: 'shared/flash', locals: { notice: "Inventory was successfully created." } %>

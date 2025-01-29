@@ -1,0 +1,39 @@
+<p class="text-success"><%= notice %></p>
+
+<% content_for :title, "Orders" %>
+
+<h1 class="my-4">Orders</h1>
+
+<div id="orders" class="table-responsive">
+  <table class="table table-striped">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Table ID</th>
+        <th>User ID</th>
+        <th>Status</th>
+        <th>Total</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% @orders.each do |order| %>
+        <tr>
+          <td><%= order.id %></td>
+          <td><%= order.table_id %></td>
+          <td><%= order.user_id %></td>
+          <td><%= order.status %></td>
+          <td><%= order.total %></td>
+          <td>
+            <%= link_to 'Show', order, class: 'btn btn-primary btn-sm' %>
+            <%= link_to 'Edit', edit_order_path(order), class: 'btn btn-warning btn-sm' %>
+            <%= link_to 'Delete', order, method: :delete, data: { confirm: 'Are you sure?' }, class: 'btn btn-danger btn-sm' %>
+          </td>
+        </tr>
+      <% end %>
+    </tbody>
+  </table>
+</div>
+
+<%= link_to 'New Order', new_order_path, class: 'btn btn-success' %>
+<%= link_to 'Home', root_path, class: 'btn btn-secondary' %>

@@ -1,0 +1,3 @@
+<%= turbo_stream.append 'dishes', partial: 'dishes/dish', locals: { dish: @dish } %>
+<%= turbo_stream.replace 'dish_form', partial: 'dishes/form', locals: { dish: Dish.new } %>
+<%= turbo_stream.append 'flash', partial: 'shared/flash', locals: { notice: "Dish was successfully created." } %>

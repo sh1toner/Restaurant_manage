@@ -1,0 +1,41 @@
+<% content_for :title, "Sales and Dish Performance Reports" %>
+
+<h1>Sales and Dish Performance Reports</h1>
+
+<h2>Sales Reports</h2>
+<table class="table">
+  <thead>
+    <tr>
+      <th>Date</th>
+      <th>Total Sales</th>
+    </tr>
+  </thead>
+  <tbody>
+    <% @sales.each do |date, total| %>
+      <tr>
+        <td><%= date %></td>
+        <td><%= number_to_currency(total) %></td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>
+
+<h2>Dish Performance Reports</h2>
+<table class="table">
+  <thead>
+    <tr>
+      <th>Dish</th>
+      <th>Quantity Sold</th>
+    </tr>
+  </thead>
+  <tbody>
+    <% @dish_performance.each do |dish, quantity| %>
+      <tr>
+        <td><%= dish %></td>
+        <td><%= quantity %></td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>
+
+<%= link_to "Home", root_path, class: 'btn btn-secondary' %>

@@ -1,0 +1,2 @@
+<%= turbo_stream.replace @inventory, partial: 'inventories/inventory', locals: { inventory: @inventory } %>
+<%= turbo_stream.append 'flash', partial: 'shared/flash', locals: { notice: "Inventory was successfully updated." } %>

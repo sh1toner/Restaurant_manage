@@ -1,0 +1,2 @@
+<%= turbo_stream.remove @inventory %>
+<%= turbo_stream.append 'flash', partial: 'shared/flash', locals: { notice: "Inventory was successfully destroyed." } %>
