@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/restaurant_management.iml" filepath="$PROJECT_DIR$/.idea/restaurant_management.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Restaurant_manage.iml" filepath="$PROJECT_DIR$/.idea/Restaurant_manage.iml" />
     </modules>
   </component>
 </project>
